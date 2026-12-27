@@ -1,0 +1,10 @@
+@font-face{font-family:"Jersey 10";src:url(Jersey10-Regular.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#1b1430;color:#fff6dc;font:18px/1.6 system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:40px 20px 64px}
+h1,h2{font-family:"Jersey 10",system-ui,sans-serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:60px}h2{font-size:32px;margin-top:36px;color:#ffd23e}
+p{margin:12px 0}a{color:#8fe3ff}a:focus-visible{outline:3px solid #ffd23e;outline-offset:3px}
+img{display:block;width:112px;height:112px;margin-bottom:20px;border-radius:24px;image-rendering:pixelated}
+.quiet{color:#cfc6e2;font-size:16px}
+footer{margin-top:48px;padding-top:16px;border-top:2px solid #3a2f5c;font-size:16px}
