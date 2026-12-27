@@ -1,15 +1,37 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Twin Ropes: about and support</title><meta name="description" content="Twin Ropes, a pixel climbing game for iPhone. Help and contact."><meta name="theme-color" content="#1b1430">
-<link rel="icon" href="../twinropes/icon.png"><link rel="stylesheet" href="../style.css"></head><body><main>
-<img src="icon.png" alt="" width="112" height="112">
-<h1>Twin Ropes</h1>
-<p>A pixel climbing game for iPhone. You climb between two ropes: tap to jump across, dodge what is coming, and see how high you get. <strong>Coming soon.</strong></p>
-<h2>Need help?</h2>
+<title>Twin Ropes: a climbing game for iPhone</title>
+<meta name="description" content="Tap to jump between two ropes and see how high you get. 28 levels, eight bosses and no ads. Coming soon to iPhone.">
+<meta name="theme-color" content="#1b1430">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="game.css"></head><body>
+<header>
+<canvas id="scene" role="img" aria-label="A climber going up between two ropes and jumping across for coins"></canvas>
+<div class="title"><h1>Twin Ropes</h1><p>One tap to jump across.<br>How high can you get?</p><p class="soon">Coming soon to iPhone</p></div>
+</header>
+<section class="screens" aria-label="Pictures from the game" tabindex="0">
+<figure><img src="img/robot.jpg" width="600" height="1299" alt="A giant robot stares at the climber under a big red light"><figcaption>Green light: climb. Red light: don't move.</figcaption></figure>
+<figure><img src="img/monkey.jpg" width="600" height="1299" alt="A huge monkey covers its eyes at the bottom of two chain ropes"><figcaption>The cheeky monkey swings the ropes together and apart.</figcaption></figure>
+<figure><img src="img/kraken.jpg" width="600" height="1299" alt="A red kraken reaches around both ropes under water"><figcaption>Giants drop by, grab a rope and throw things.</figcaption></figure>
+<figure><img src="img/lion.jpg" width="600" height="1299" alt="A pink lion boss with three hearts blocks the way in a star palace"><figcaption>Eight bosses, each with its own moves.</figcaption></figure>
+<figure><img src="img/gust.jpg" width="600" height="1299" alt="Wind bends both ropes while a giant frog looks on"><figcaption>Wind bends the ropes. Wait for your moment.</figcaption></figure>
+</section>
+<main>
+<h2>What's up there</h2>
+<ul>
+<li><strong>28 levels,</strong> from the jungle to dreamland, most with a trick of their own.</li>
+<li><strong>Ropes that misbehave:</strong> oily, icy, stretchy, on fire, or about to snap.</li>
+<li><strong>Climb of the Day:</strong> a new climb every day, the same for everyone.</li>
+<li><strong>Outfits and characters</strong> to buy with the coins you catch.</li>
+<li><strong>A scoreboard</strong> through Game Center, to see who got highest.</li>
+</ul>
+<h2>Free to start</h2>
+<p>The first four levels are free, for as long as you like. One purchase of $2.99 opens the rest for good. No ads, and no coins to buy.</p>
+<h2 id="help">Need help?</h2>
 <p>Write to <a href="mailto:games@neilfarrugia.com">games@neilfarrugia.com</a>. Please say which iPhone you have and what happened.</p>
-<h2>Quick answers</h2>
 <p><strong>No sound?</strong> The game follows your iPhone's silent switch. Sound and music also have their own switches under Settings in the game.</p>
 <p><strong>No scoreboard?</strong> Sign in to Game Center in your iPhone's Settings, then tap Scores on the start screen. Only climbs from the ground count.</p>
 <p><strong>Too much shaking or flashing?</strong> Choose "Less motion" under Settings in the game.</p>
 <footer><a href="privacy/">Privacy policy</a></footer>
-</main></body></html>
+</main>
+<script src="scene.js"></script>
+</body></html>
